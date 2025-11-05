@@ -1,0 +1,12 @@
+.sidebar.open {
+  width: 250px;
+}
+
+.sidebar.closed {
+  width: 1px;
+}
+
+.main-content {
+  padding: 20px;
+  transition: margin-left 0.2s;
+}
